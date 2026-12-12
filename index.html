@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Celina — Brasserie &amp; terrasse · 77 rue Claude Bernard, Paris 5e</title>
+<meta name="description" content="Brasserie Celina, 77 rue Claude Bernard (Paris 5e) : ouverte de 7h à 2h, terrasse, happy hour dès 16h, événements privés et banquets de mariage.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Josefin+Sans:wght@300;400;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#0f3b2e;--vert2:#0a2a20;--bordeaux:#6a1423;--laiton:#c19a4d;--laiton2:#e1c685;--marbre:#f3efe6;--encre:#1b1a17}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Josefin Sans",system-ui,sans-serif;background:var(--marbre);color:var(--encre);line-height:1.65;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{width:min(1120px,90vw);margin:auto}
+.cg{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500}
+.deco{height:14px;border-top:2px solid var(--laiton);border-bottom:2px solid var(--laiton);position:relative}
+.deco::after{content:"";position:absolute;inset:2px 0;background:repeating-linear-gradient(90deg,var(--laiton) 0 2px,transparent 2px 10px)}
+header{position:sticky;top:0;z-index:50;background:var(--vert);color:var(--marbre)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-family:Limelight;font-size:1.8rem;text-decoration:none;color:var(--laiton2);letter-spacing:.06em}
+nav{display:flex;gap:26px;align-items:center;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+nav a{text-decoration:none}nav a:hover{color:var(--laiton2)}
+.btn{display:inline-block;padding:13px 30px;border:1.5px solid var(--laiton);color:var(--laiton2);text-decoration:none;text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:600;transition:.25s;background:transparent;white-space:nowrap}
+.btn:hover{background:var(--laiton);color:var(--vert2)}
+.btn.s{background:var(--bordeaux);border-color:var(--bordeaux);color:#fff}.btn.s:hover{background:var(--laiton);border-color:var(--laiton);color:var(--vert2)}
+.hero{background:var(--vert);color:var(--marbre);text-align:center;padding:40px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 100%,rgba(193,154,77,.09) 0 4deg,transparent 4deg 10deg)}
+.hero .wrap{position:relative}
+.hero small{letter-spacing:.5em;text-transform:uppercase;font-size:.78rem;color:var(--laiton2)}
+.hero h1{font-family:Limelight;font-weight:400;font-size:clamp(4.4rem,12vw,9rem);line-height:1;color:var(--laiton2);margin:6px 0 0;text-shadow:0 4px 0 var(--vert2)}
+.hero .cg{font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:22px}
+.hours{display:inline-flex;align-items:center;gap:18px;border:1.5px solid var(--laiton);padding:10px 26px;margin:6px 0 26px;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase}
+.hours i,.big-h i{text-transform:none;font-family:'Josefin Sans';font-style:normal;font-size:.55em;letter-spacing:0}.hours b{font-family:Limelight;font-weight:400;font-size:1.6rem;color:var(--laiton2);letter-spacing:.04em}
+.hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.arch{width:min(760px,92vw);margin:0 auto;height:340px;border-radius:380px 380px 0 0;overflow:hidden;border:2px solid var(--laiton);border-bottom:0;position:relative}
+.arch img{width:100%;height:100%;object-fit:cover}
+section{padding:96px 0}
+.sec-t{text-align:center;margin-bottom:46px}
+.sec-t small{letter-spacing:.4em;text-transform:uppercase;font-size:.76rem;color:var(--bordeaux);font-weight:600}
+h2{font-family:Limelight;font-weight:400;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;color:var(--vert);margin-top:8px}
+.clock{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--vert);background:#fff}
+.clock .ph{min-height:420px;position:relative;overflow:hidden;background:var(--vert2)}
+.clock .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.clock .ph img.on{opacity:1}
+.clock .tx{padding:44px;display:flex;flex-direction:column;justify-content:center}
+.big-h{font-family:Limelight;font-size:clamp(3.6rem,8vw,6rem);line-height:1;color:var(--bordeaux)}
+.clock h3{font-family:"Cormorant Garamond";font-style:italic;font-size:2rem;color:var(--vert);margin:6px 0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;background:linear-gradient(90deg,var(--vert) 0,var(--laiton) 100%);border-radius:6px;margin:26px 0 8px;outline:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--bordeaux);border:3px solid var(--laiton2);cursor:grab}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--bordeaux);border:3px solid var(--laiton2)}
+.ticks{display:flex;justify-content:space-between;font-size:.74rem;letter-spacing:.1em;opacity:.7}
+.hh{display:inline-block;align-self:flex-start;background:var(--bordeaux);color:#fff;padding:3px 12px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;margin-top:6px}
+.hh[hidden]{display:none}
+.serv{background:var(--vert);color:var(--marbre)}
+.serv h2{color:var(--laiton2)}.serv .sec-t small{color:var(--laiton)}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--laiton);border:1px solid var(--laiton)}
+.sgrid div{background:var(--vert);padding:30px 22px;text-align:center;transition:.3s}
+.sgrid div:hover{background:var(--vert2)}
+.sgrid .i{font-size:1.9rem;display:block;margin-bottom:6px}
+.sgrid b{display:block;font-family:Limelight;font-weight:400;font-size:1.15rem;color:var(--laiton2);margin-bottom:2px}
+.sgrid span.t{font-size:.84rem;opacity:.8}
+.ev{display:grid;grid-template-columns:1.1fr .9fr;background:var(--bordeaux);color:#fff;align-items:stretch}
+.ev .tx{padding:64px 56px}
+.ev h2{color:var(--laiton2)}
+.ev img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.ev ul{list-style:none;margin:18px 0 26px}.ev li{padding:6px 0 6px 26px;position:relative}.ev li::before{content:"◆";position:absolute;left:0;color:var(--laiton2);font-size:.7rem;top:11px}
+.inf{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.ficha{border:2px solid var(--vert);padding:38px;background:#fff;position:relative}
+.ficha::before{content:"";position:absolute;inset:6px;border:1px solid var(--laiton);pointer-events:none}
+.ficha h3{font-family:Limelight;font-weight:400;color:var(--vert);font-size:1.4rem;margin:18px 0 4px}.ficha h3:first-child{margin-top:0}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;margin-top:8px}.live i{width:10px;height:10px;border-radius:50%;background:#999}.live.on i{background:#2e9b4f;box-shadow:0 0 0 4px rgba(46,155,79,.2)}
+.small{font-size:.82rem;opacity:.7}
+.mapa{border:2px solid var(--vert);min-height:420px}.mapa iframe{width:100%;height:100%;min-height:420px;border:0}
+footer{background:var(--vert2);color:var(--laiton2);padding:28px 0 34px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mcta{display:none}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav a:not(.btn){display:none}header .btn{padding:8px 16px;font-size:.7rem;letter-spacing:.12em}
+ .arch{height:240px}
+ .clock,.ev,.inf{grid-template-columns:1fr}.clock .ph{min-height:260px}.clock .tx{padding:30px 24px}
+ .sgrid{grid-template-columns:1fr 1fr}.ev .tx{padding:44px 26px}.ev img{min-height:240px}
+ .hours{gap:10px;padding:8px 14px;font-size:.74rem}
+ section{padding:62px 0}
+ .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--vert);padding:10px;gap:10px;border-top:2px solid var(--laiton)}.mcta .btn{flex:1;text-align:center;padding:12px}
+ footer{padding-bottom:84px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#">Celina</a>
+<nav><a href="#jour">De 7h à 2h</a><a href="#services">Services</a><a href="#events">Événements</a><a class="btn" href="tel:+33145327392">Réserver</a></nav></div></header>
+<div class="deco"></div>
+
+<div class="hero"><div class="wrap">
+ <small>Brasserie · Paris 5e · Rue Claude Bernard</small>
+ <h1>Celina</h1>
+ <div class="cg">la brasserie du quartier, du matin à la nuit</div>
+ <div class="hours"><span>Tous les jours</span><b>7<i>h</i> — 2<i>h</i></b><span>Terrasse</span></div>
+ <div class="ctas"><a class="btn s" href="tel:+33145327392">01 45 32 73 92</a><a class="btn" href="#jour">Que faire chez Celina ?</a></div>
+ <div class="arch"><img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=1400&q=75&auto=format&fit=crop" alt="Terrasse de brasserie dans une rue de Paris" fetchpriority="high"></div>
+</div></div>
+<div class="deco"></div>
+
+<section id="jour"><div class="wrap">
+ <div class="sec-t rv"><small>Une brasserie, dix-neuf heures par jour</small><h2>Quelle heure est-il&nbsp;?</h2><p class="small" style="margin-top:8px">Faites glisser le curseur pour voir ce que la maison vous propose.</p></div>
+ <div class="clock rv">
+  <div class="ph" id="ph">
+   <img class="on" src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=900&q=75&auto=format&fit=crop" alt="Petit-déjeuner">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900&q=75&auto=format&fit=crop" alt="Steak frites">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=900&q=75&auto=format&fit=crop" alt="Cocktail au bar">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1541544537156-7627a7a4aa1c?w=900&q=75&auto=format&fit=crop" alt="Bière et burger">
+  </div>
+  <div class="tx">
+   <div class="big-h" id="hh">7<i>h</i></div>
+   <h3 id="ht">La brasserie ouvre</h3>
+   <p id="hp"></p>
+   <span class="hh" id="hbadge" hidden>Happy hour</span>
+   <input type="range" id="sl" min="7" max="26" value="7" step="1" aria-label="Heure de la journée">
+   <div class="ticks"><span>7h</span><span>12h</span><span>16h</span><span>20h</span><span>2h</span></div>
+  </div>
+ </div>
+ <p class="small rv" style="text-align:center;margin-top:16px">Les propositions par moment de la journée sont indicatives : la carte détaillée est à demander au restaurant.</p>
+</div></section>
+
+<section class="serv" id="services"><div class="wrap">
+ <div class="sec-t rv"><small>Tout pour être bien</small><h2>La brasserie, <span class="cg" style="text-transform:none">à votre mesure</span></h2></div>
+ <div class="sgrid rv">
+  <div><span class="i">☀</span><b>Terrasse</b><span class="t">Pour profiter de la rue Claude Bernard</span></div>
+  <div><span class="i">🥂</span><b>Happy hour</b><span class="t">De 16h à 2h (à confirmer)</span></div>
+  <div><span class="i">🧸</span><b>Coin enfants</b><span class="t">Un espace pour les plus petits</span></div>
+  <div><span class="i">🐾</span><b>Animaux admis</b><span class="t">Vos compagnons sont les bienvenus</span></div>
+  <div><span class="i">🛍</span><b>À emporter</b><span class="t">Vente à emporter disponible</span></div>
+  <div><span class="i">♿</span><b>Accessible</b><span class="t">Accès pour personnes à mobilité réduite</span></div>
+  <div><span class="i">❄</span><b>Climatisation</b><span class="t">Salle climatisée, wifi disponible</span></div>
+  <div><span class="i">🚬</span><b>Espace fumeurs</b><span class="t">Zone dédiée</span></div>
+ </div>
+</div></section>
+
+<section style="padding:0" id="events"><div class="ev">
+ <div class="tx rv"><div class="sec-t" style="text-align:left;margin-bottom:14px"><small style="color:var(--laiton2)">Fêtes &amp; réceptions</small><h2>Vos événements, <span class="cg" style="text-transform:none">chez Celina</span></h2></div>
+  <p>Anniversaire, repas d’entreprise, mariage : la brasserie propose des événements privés et des banquets de mariage.</p>
+  <ul><li>Événements privés</li><li>Banquets de mariage</li><li>Terrasse et salle</li></ul>
+  <a class="btn" href="tel:+33665424929">Demander un devis · 06 65 42 49 29</a></div>
+ <img loading="lazy" src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1000&q=75&auto=format&fit=crop" alt="Convives attablés dans un restaurant">
+</div></section>
+
+<section id="infos"><div class="wrap">
+ <div class="sec-t rv"><small>Nous trouver</small><h2>77 rue Claude Bernard</h2></div>
+ <div class="inf">
+  <div class="ficha rv">
+   <h3>Horaires</h3><p><b>Tous les jours : 7h – 2h</b></p>
+   <div class="live" id="lv"><i></i><span id="lvt"></span></div>
+   <p class="small">Horaires indiqués sur la page de réservation du restaurant ; à confirmer par téléphone.</p>
+   <h3>Adresse</h3><p>77 rue Claude Bernard<br>75005 Paris</p>
+   <h3>Contact</h3><p><a href="tel:+33145327392">+33 1 45 32 73 92</a><br><a href="tel:+33665424929">+33 6 65 42 49 29</a><br><a href="mailto:restaurantcelina.56@gmail.com">restaurantcelina.56@gmail.com</a><br><a href="https://celina-restaurant-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Page de réservation →</a></p>
+  </div>
+  <div class="mapa rv"><iframe loading="lazy" title="Plan d’accès Celina" src="https://www.google.com/maps?q=77+rue+Claude+Bernard,+75005+Paris&output=embed"></iframe></div>
+ </div>
+</div></section>
+
+<div class="deco"></div>
+<footer><div class="wrap"><span><b>Celina</b> · 77 rue Claude Bernard, 75005 Paris</span><span>Site de démonstration non officiel · Démo réalisée par David Oliver</span></div></footer>
+<div class="mcta"><a class="btn" href="https://www.google.com/maps?q=77+rue+Claude+Bernard,+75005+Paris" target="_blank" rel="noopener">Itinéraire</a><a class="btn s" href="tel:+33145327392">Appeler</a></div>
+<script>
+
+const H={0:[[420,1560]],1:[[420,1560]],2:[[420,1560]],3:[[420,1560]],4:[[420,1560]],5:[[420,1560]],6:[[420,1560]]};
+function parisNow(){const p=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'].indexOf(g('weekday').toLowerCase()),m:(+g('hour')%24)*60+ +g('minute')}}
+function isOpen(){const n=parisNow();const t=H[n.d];if(!t)return false;return t.some(([a,b])=>b>a?(n.m>=a&&n.m<b):(n.m>=a||n.m<b))}
+
+const lv=document.getElementById('lv');const on=isOpen();lv.classList.toggle('on',on);document.getElementById('lvt').textContent=on?'Ouvert en ce moment':'Fermé en ce moment · ouverture à 7h';
+const S=[[7,'La brasserie ouvre','Dès 7h, la salle et la terrasse accueillent les lève-tôt du quartier pour un café ou un petit-déjeuner.',0],
+[11,'L’heure du déjeuner','Une pause en salle ou en terrasse, entre deux cours ou deux rendez-vous. Carte à demander sur place.',1],
+[16,'Happy hour','La soirée démarre : l’happy hour est annoncé de 16h à 2h (à confirmer avec la maison).',2],
+[19,'Le dîner','Un dîner entre amis ou en famille, dans l’ambiance de la brasserie.',1],
+[22,'La nuit est jeune','La brasserie reste ouverte jusqu’à 2h du matin : un dernier verre ?',3]];
+const sl=document.getElementById('sl');
+function up(){const v=+sl.value;let s=S[0];for(const x of S)if(v>=x[0])s=x;const h=v%24;document.getElementById('hh').innerHTML=h+'<i>h</i>';document.getElementById('ht').textContent=s[1];document.getElementById('hp').textContent=s[2];document.getElementById('hbadge').hidden=!(v>=16);
+ document.querySelectorAll('#ph img').forEach((im,i)=>im.classList.toggle('on',i===s[3]))}
+sl.oninput=up;up();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
